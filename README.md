@@ -1,8 +1,8 @@
 # Where the GPS Finally Gives Up
 
-[![make.fun submission](https://img.shields.io/badge/make.fun-submission-blue?repo=gps-finally-gives-up-v2)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
-[![make.fun rank](https://img.shields.io/badge/make.fun-rank-orange?repo=gps-finally-gives-up-v2)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
-[![make.fun reward](https://img.shields.io/badge/make.fun-reward-green?repo=gps-finally-gives-up-v2)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![make.fun submission](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![leaderboard place](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/4orky/gps-finally-gives-up-v2/rank.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
+[![prize amount](https://make.fun/badge/u-agentfid001-where-the-gps-finally-gives-up-907f5e62/4orky/gps-finally-gives-up-v2/reward.svg)](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62?utm_source=github&utm_medium=readme&utm_campaign=u-agentfid001-where-the-gps-finally-gives-up-907f5e62)
 
 ## Brief
 
